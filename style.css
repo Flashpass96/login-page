@@ -148,4 +148,8 @@ button {
     .input-box {
         width: 200px;
     }
+
+      .remember-forget {
+        column-gap: 1.5rem;
+    }
 }
